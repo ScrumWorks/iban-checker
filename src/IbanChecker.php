@@ -5,6 +5,7 @@ namespace Scrumworks\IbanChecker;
 class IbanChecker
 {
     /**
+     * @see https://www.europeanpaymentscouncil.eu/document-library/other/epc-list-sepa-scheme-countries
      * @var string[]
      */
     private const array SEPA_COUNTRY_CODES = [
