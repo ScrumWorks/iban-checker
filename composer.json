@@ -1,0 +1,12 @@
+{
+    "name": "scrumworks/iban-checker",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Scrumworks\\IbanChecker\\": "src/"
+        }
+    },
+    "require": {
+      "php": ">=8.4"
+    }
+}
