@@ -23,7 +23,6 @@ class IbanChecker
         'ES', // Spain (ES), Canary Islands (ES)
         'FI', // Finland (FI), Åland Islands (FI)
         'FR', // France (FR), French Guiana (GF), Guadeloupe (GP), Martinique (MQ), Mayotte (YT), Réunion (RE), Saint Barthélemy (BL), Saint Martin (French part) (MF), Saint Pierre and Miquelon (PM)
-        'GB', // United Kingdom (GB), Guernsey (GG), Isle of Man (IM), Jersey (JE)
         'GI', // Gibraltar (GI)
         'GR', // Greece (GR)
         'HR', // Croatia (HR)
@@ -45,12 +44,15 @@ class IbanChecker
         'PL', // Poland (PL)
         'PT', // Portugal (PT), Madeira (PT), // Azores (PT)
         'RO', // Romania (RO)
-        'RS', // Serbia (RS)
         'SE', // Sweden (SE)
         'SI', // Slovenia (SI)
         'SK', // Slovakia (SK)
         'SM', // San Marino (SM)
         'VA', // Vatican City State (VA)
+
+        // Problems with FIO
+        // 'RS', // Serbia (RS)
+        // 'GB', // United Kingdom (GB), Guernsey (GG), Isle of Man (IM), Jersey (JE)
     ];
 
     public function isSepa(string $iban): bool
